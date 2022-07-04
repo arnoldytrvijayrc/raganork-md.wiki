@@ -1,0 +1,1 @@
+Plugins can be installed by using .install <link>. Use the links below
